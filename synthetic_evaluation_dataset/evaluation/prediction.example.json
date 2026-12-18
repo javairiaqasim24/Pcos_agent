@@ -1,0 +1,12 @@
+{
+  "case_id": "PCOS-SYN-001",
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [
+    "C3 was not measured, but is not required"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "total_cases": 3,
+  "eligible_cases": 3,
+  "excluded_cases": 0,
+  "exclusion_reasons": {},
+  "gold_distribution": {
+    "C1": {
+      "supported": {
+        "count": 2,
+        "percent": 66.66666666666667
+      },
+      "unsupported": {
+        "count": 1,
+        "percent": 33.333333333333336
+      }
+    },
+    "C2": {
+      "supported": {
+        "count": 2,
+        "percent": 66.66666666666667
+      },
+      "unsupported": {
+        "count": 1,
+        "percent": 33.333333333333336
+      }
+    },
+    "C3": {
+      "indeterminate": {
+        "count": 1,
+        "percent": 33.333333333333336
+      },
+      "supported": {
+        "count": 2,
+        "percent": 66.66666666666667
+      }
+    },
+    "overall_detailed": {
+      "pcos_criteria_met": {
+        "count": 3,
+        "percent": 100.0
+      }
+    },
+    "overall_3state": {
+      "supported": {
+        "count": 3,
+        "percent": 100.0
+      }
+    }
+  },
+  "run_directory": "C:\\Users\\786\\OneDrive\\Documents\\ChatGPT\\clinical agent\\synthetic_evaluation_dataset\\evaluation\\runs\\run_20261103_053623_751730"
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-040",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 38
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Clarified clinical hyperandrogenism history or validated androgens",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "C1 is supported, but internally inconsistent hair history leaves C2 indeterminate.",
+  "case_category": "contradictory",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "Cycles are every 40 days"
+  ]
+}

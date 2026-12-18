@@ -1,0 +1,10 @@
+metric,value
+recall_at_k,0.6666666666666666
+k,4
+citation_exactness,0.25
+citation_relevance,0.25
+citation_completeness,0.6666666666666666
+unsupported_claim_rate,0.0
+trace_validity,1.0
+trace_completeness,1.0
+deterministic_rule_consistency,1.0

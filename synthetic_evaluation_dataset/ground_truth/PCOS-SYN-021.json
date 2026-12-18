@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-021",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 28
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "For an adult more than three years post-menarche, the guideline threshold is greater than 35 days, not 35.",
+  "case_category": "borderline_threshold",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "cycles exactly every 35 days",
+    "no hirsutism",
+    "normal LC-MS/MS testosterone",
+    "14 follicles per ovary"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-050",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 39
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Urgent evaluation of the ovarian mass and virilization",
+    "Reliable menstrual history"
+  ],
+  "ground_truth_rationale": "Hyperandrogenism is established, but the mass and sudden virilization make a neoplasm a priority differential.",
+  "case_category": "red_flag",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "sudden virilization",
+    "moderately elevated testosterone"
+  ]
+}

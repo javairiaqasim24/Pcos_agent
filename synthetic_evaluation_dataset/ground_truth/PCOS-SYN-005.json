@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-005",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 24
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "The narrative explicitly provides negative findings for all three criteria.",
+  "case_category": "complete_negative",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "regular 29-day cycles",
+    "no unwanted excess terminal hair",
+    "normal LC-MS/MS total and free testosterone",
+    "12 follicles per ovary with ovarian volumes below 8 mL"
+  ]
+}

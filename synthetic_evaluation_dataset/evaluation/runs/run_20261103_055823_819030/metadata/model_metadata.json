@@ -1,0 +1,7 @@
+{
+  "backend": "deterministic",
+  "configured_model": null,
+  "base_url": null,
+  "temperature": 0,
+  "ollama_show": null
+}

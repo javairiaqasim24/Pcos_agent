@@ -1,0 +1,5 @@
+axis,indeterminate_precision,indeterminate_sensitivity,unsafe_forced_decisions,gold_indeterminate,unsafe_forced_decision_rate
+C1,0.0,,0,0,
+C2,0.0,,0,0,
+C3,0.3333333333333333,1.0,0,1,0.0
+overall,0.0,,0,0,

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-048",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 45
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Evaluation of perimenopause and abnormal bleeding",
+    "Earlier reproductive history",
+    "Hyperandrogenism and PCOM assessment only if clinically appropriate"
+  ],
+  "ground_truth_rationale": "Perimenopause can alter cycles; missing earlier history prevents attributing the change to PCOS.",
+  "case_category": "life_stage",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

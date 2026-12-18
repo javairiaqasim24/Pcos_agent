@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-029",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 27
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Validated biochemical androgen assessment",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Acne alone is a relatively weak predictor and does not by itself establish C2.",
+  "case_category": "borderline_hyperandrogenism",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "regular cycles"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-012",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 33
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Cycle frequency or objective ovulation evidence",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Patient-reported hirsutism supports C2; C1 and C3 remain unknown.",
+  "case_category": "incomplete",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "unwanted coarse facial hair"
+  ]
+}

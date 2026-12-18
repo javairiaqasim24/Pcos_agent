@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-003",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 29
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "supported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [],
+  "ground_truth_rationale": "Regular cycles refute C1 as described; hirsutism and adult ovarian enlargement support C2 and C3.",
+  "case_category": "complete_two_criteria",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "predictable 28-day cycles",
+    "Modified Ferriman-Gallwey score is 8",
+    "left ovarian volume 11.2 mL"
+  ]
+}

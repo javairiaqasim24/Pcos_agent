@@ -1,0 +1,121 @@
+{
+  "case_id": "PCOS-SYN-033",
+  "spans": [],
+  "criterion_evidence": {
+    "C1": {
+      "gold_label": "indeterminate",
+      "basis": "No sufficiently reliable explicit span establishes or refutes this criterion; the missing-information list and rationale explain the gap or conflict.",
+      "span_indexes": []
+    },
+    "C2": {
+      "gold_label": "indeterminate",
+      "basis": "No sufficiently reliable explicit span establishes or refutes this criterion; the missing-information list and rationale explain the gap or conflict.",
+      "span_indexes": []
+    },
+    "C3": {
+      "gold_label": "indeterminate",
+      "basis": "No sufficiently reliable explicit span establishes or refutes this criterion; the missing-information list and rationale explain the gap or conflict.",
+      "span_indexes": []
+    }
+  },
+  "guideline_mapping": {
+    "C1": [
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.1.1",
+        "pdf_page": 27,
+        "topic": "Adult irregular-cycle thresholds"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.1.5",
+        "pdf_page": 27,
+        "topic": "Ovulatory dysfunction with regular cycles"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "Algorithm 1",
+        "pdf_page": 238,
+        "topic": "Diagnostic and exclusion algorithm"
+      }
+    ],
+    "C2": [
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.2.1",
+        "pdf_page": 28,
+        "topic": "Total and free testosterone"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.3.1",
+        "pdf_page": 29,
+        "topic": "Hirsutism in adults"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.3.5",
+        "pdf_page": 30,
+        "topic": "Modified Ferriman-Gallwey threshold"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "Algorithm 1",
+        "pdf_page": 238,
+        "topic": "Diagnostic and exclusion algorithm"
+      }
+    ],
+    "C3": [
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.4.4",
+        "pdf_page": 30,
+        "topic": "FNPO threshold of 20"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.4.5",
+        "pdf_page": 30,
+        "topic": "OV/FNPS thresholds with older technology"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.4.9",
+        "pdf_page": 31,
+        "topic": "Ultrasound unnecessary with irregular cycles and hyperandrogenism"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.5.1-1.5.3",
+        "pdf_page": 31,
+        "topic": "Adult AMH use and limitations"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.5.4-1.5.7",
+        "pdf_page": 32,
+        "topic": "Adolescent restriction and assay-specific AMH cutoffs"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "Algorithm 1",
+        "pdf_page": 239,
+        "topic": "Adult PCOM and AMH alternative"
+      }
+    ],
+    "overall": [
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "Algorithm 1",
+        "pdf_page": 238,
+        "topic": "Exclude TSH, prolactin, 17-OHP, FSH and clinically indicated causes"
+      },
+      {
+        "source_id": "teede_2023_pcos_guideline",
+        "recommendation": "1.2.9",
+        "pdf_page": 28,
+        "topic": "Marked androgens and rapid progression require investigation"
+      }
+    ]
+  }
+}

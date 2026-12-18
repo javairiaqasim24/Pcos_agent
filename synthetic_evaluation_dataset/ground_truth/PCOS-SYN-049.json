@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-049",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 33
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Medication indication, dose, timing, and pre-treatment phenotype",
+    "Assessment after clinically appropriate medication management",
+    "Ovarian assessment if later needed"
+  ],
+  "ground_truth_rationale": "Exogenous androgen exposure confounds both cycles and biochemical androgen interpretation.",
+  "case_category": "iatrogenic",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

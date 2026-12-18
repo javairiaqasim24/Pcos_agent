@@ -1,0 +1,60 @@
+{
+  "manifest_schema": "1.0",
+  "manifest_version": "<sha256 prefix of entries; written by `pcos-agent manifest`>",
+  "generated_at": "<ISO-8601 UTC>",
+  "data_dir_note": "Paths are relative to the configured data directory (PCOS_DATA_DIR).",
+  "field_reference": {
+    "document_id": "stable, unique, lowercase; never reuse for a different PDF",
+    "source_type": "guideline | case_report",
+    "split": "index | heldout_eval | excluded  (only 'index' is ever embedded)",
+    "authority": "authoritative (guidelines) | secondary_example (case reports)",
+    "disease": "routing key used by retrieval topic filters",
+    "version": "edition / journal citation / PMC OA version actually on disk",
+    "license_status": "publisher_terms_stated | copyright_unverified | open_access_cc_*",
+    "sha256": "SHA-256 of the unmodified PDF; ingestion refuses a mismatch"
+  },
+  "entries": [
+    {
+      "document_id": "example-society-topic-2024",
+      "title": "Full guideline title as printed on the PDF",
+      "source_type": "guideline",
+      "disease": "hyperprolactinemia",
+      "publisher": "Issuing society or publisher",
+      "year": 2024,
+      "version": "Journal 2024;vol:pages or edition statement",
+      "path": "PCOS_DIFFERENTIAL_GUIDELINE_PDFS/Example_2024.pdf",
+      "sha256": "<64 hex characters>",
+      "license_status": "copyright_unverified",
+      "split": "index",
+      "authority": "authoritative",
+      "url": "https://publisher.example/article",
+      "doi": "10.xxxx/xxxxx",
+      "pmid": null,
+      "pmcid": null,
+      "pages": 12,
+      "notes": "",
+      "extra": {}
+    },
+    {
+      "document_id": "case-pmc0000000",
+      "title": "Case report title",
+      "source_type": "case_report",
+      "disease": "nonclassic_cah",
+      "publisher": "Journal name",
+      "year": 2023,
+      "version": "PMC OA v1",
+      "path": "pdfs of case reports/case_reports/nonclassic_cah/PMC0000000.pdf",
+      "sha256": "<64 hex characters>",
+      "license_status": "open_access_cc_by",
+      "split": "index",
+      "authority": "secondary_example",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC0000000/",
+      "doi": "10.xxxx/xxxxx",
+      "pmid": "00000000",
+      "pmcid": "PMC0000000",
+      "pages": 5,
+      "notes": "",
+      "extra": {}
+    }
+  ]
+}

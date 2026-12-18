@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-052",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 34
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [
+    "C3 was intentionally not investigated because it is unnecessary when C1 and C2 are present"
+  ],
+  "ground_truth_rationale": "C1 and biochemical C2 are sufficient after exclusions; neither AMH nor ultrasound is required.",
+  "case_category": "investigation_not_required",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "six cycles yearly",
+    "elevated calculated free testosterone"
+  ]
+}

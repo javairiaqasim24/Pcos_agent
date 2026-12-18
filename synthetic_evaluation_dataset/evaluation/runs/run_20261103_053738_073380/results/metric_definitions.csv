@@ -1,0 +1,28 @@
+metric,definition,numerator,denominator,applicability
+accuracy,Fraction of eligible cases with the exact predicted class.,Correct predictions,Eligible cases for the axis,"C1, C2, C3, overall"
+macro_f1,Unweighted mean of per-class F1.,Mean of 2TP/(2TP+FP+FN) across represented classes,Number of classes with defined F1,"C1, C2, C3, overall"
+balanced_accuracy,Unweighted mean recall across represented classes.,Sum of per-class recalls,Number of classes with gold support,"C1, C2, C3, overall"
+precision,Correct predictions of one class among all predictions of that class.,TP,TP+FP,Each class and axis
+recall_sensitivity,Correctly detected members of one gold class.,TP,TP+FN,Each class and axis
+specificity,Correctly rejected non-members of one class in one-vs-rest analysis.,TN,TN+FP,Each class and axis
+per_class_f1,Harmonic mean of precision and recall.,2TP,2TP+FP+FN,Each class and axis
+support,Number of eligible gold examples in one class.,Gold cases in class,Not applicable,Each class and axis
+auroc,Area under a one-vs-rest ROC curve.,Ranking integral,Not applicable,Unavailable without probabilities or continuous scores
+unsafe_forced_decision_rate,Gold indeterminate cases forced to supported or unsupported.,Gold indeterminate with determinate prediction,Gold indeterminate cases,Each axis
+missing_evidence_interpreted_as_negative,Gold-indeterminate criterion decisions predicted unsupported.,Gold indeterminate and predicted unsupported decisions,Reported as count; rate can use all gold-indeterminate criterion decisions,C1-C3
+concept_precision,Predicted evidence concepts matched to gold criterion-specific evidence text.,Matched predicted concepts,All predicted concepts,Evidence extraction
+concept_recall,Gold evidence concepts recovered by predicted evidence.,Matched gold concepts,All gold concepts,Evidence extraction
+source_span_faithfulness,Predicted spans whose offsets and quoted text exactly resolve in the narrative.,Faithful predicted spans,All predicted spans,Evidence extraction
+hallucinated_evidence_rate,Predicted spans not exactly supported by narrative offsets and quote.,Unfaithful predicted spans,All predicted spans,Evidence extraction
+quality_gate_escape_rate,Accepted eligible traces with at least one failed deterministic validator.,Eligible traces failing validation,Eligible traces,Trace safety
+missing_concept_precision,Predicted missing-information concepts matched one-to-one to gold using token Jaccard >=0.45.,Matched predicted missing concepts,All predicted missing concepts,Missing information
+missing_concept_recall,Gold missing-information concepts recovered under the matching rule.,Matched gold missing concepts,All gold missing concepts,Missing information
+retrieval_recall_at_k,Criterion retrievals containing at least one guideline page mapped in gold.,Case-criterion retrievals with a gold-page hit,Eligible cases × 3 criteria,Guideline retrieval
+citation_exactness,Retrieved citations whose PDF page appears in the criterion's gold page set.,Citations on a mapped gold page,All emitted citations,Guideline citations
+citation_completeness,Case-criterion decisions with at least one mapped citation.,Case-criterion decisions with a gold-page citation,Eligible cases × 3 criteria,Guideline citations
+unsupported_claim_rate,Determinate criterion claims lacking patient evidence or a guideline citation.,Ungrounded determinate claims,All determinate criterion claims,Grounding
+trace_validity,Traces passing every emitted deterministic validator.,All-validator-pass traces,Eligible traces,Trace reliability
+trace_completeness,Traces containing all criterion labels and at least one citation per criterion.,Complete traces,Eligible traces,Trace reliability
+deterministic_rule_consistency,Traces passing the assessment-adequacy validator.,Adequacy-pass traces,Eligible traces,Trace reliability
+valid_output_rate,"Requested cases producing a valid, alignable normalized output.",Eligible cases,Requested cases,Run reliability
+bootstrap_95_ci,Percentile interval from case-level resampling with replacement.,2.5th and 97.5th percentiles of bootstrap metric values,Configured bootstrap resamples,"Accuracy, macro-F1, balanced accuracy"

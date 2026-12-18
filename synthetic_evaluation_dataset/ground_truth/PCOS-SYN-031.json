@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-031",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 29
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Reconciliation of menstrual history or objective ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "The narrative and diary conflict, so C1 is not assigned a determinate label.",
+  "case_category": "contradictory",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-032",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 35
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Standardized or history-aware hirsutism assessment and/or validated androgens",
+    "Cycle frequency or ovulation evidence",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Conflicting clinical observations affected by cosmetic treatment prevent a reliable C2 judgment.",
+  "case_category": "contradictory",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

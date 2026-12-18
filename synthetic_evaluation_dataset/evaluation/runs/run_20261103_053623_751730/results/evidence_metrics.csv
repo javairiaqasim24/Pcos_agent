@@ -1,0 +1,10 @@
+metric,value
+concept_precision,1.0
+concept_recall,0.2222222222222222
+source_span_faithfulness,1.0
+hallucinated_evidence_rate,0.0
+quality_gate_escape_rate,0.0
+value_exactness,unavailable
+unit_exactness,unavailable
+method_exactness,unavailable
+combined_value_unit_method_exactness,unavailable

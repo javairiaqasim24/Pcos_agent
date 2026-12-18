@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pcos-clinical-agent"
+version = "0.2.0"
+description = "Auditable PCOS clinical reasoning with page-cited dense retrieval over the 2023 International Evidence-Based Guideline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+# torch is installed separately from the CPU wheel index (see README) to avoid CUDA wheels.
+dependencies = [
+    "docling>=2.60,<3",
+    "docling-core>=2.48,<3",
+    "sentence-transformers>=5.0,<6",
+    "transformers>=4.50,<6",
+    "chromadb>=1.0,<2",
+    "pypdf>=5.0,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+pcos-agent = "pcos_agent.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pcos_agent"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: loads Docling layout models or the bge-large encoder (minutes on CPU)",
+    "index: requires the full ingested Chroma index at PCOS_CHROMA_PATH",
+]

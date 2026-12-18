@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-024",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 30
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Ethnicity-appropriate mFG threshold and/or validated androgens",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "An mFG score of 4 sits within the guideline's ethnicity-dependent 4-6 threshold range, so C2 cannot be fixed without context.",
+  "case_category": "borderline_hirsutism",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "Cycles are regular"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-043",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 35
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Evaluation and treatment of thyroid disease",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Ultrasound or assay-specific AMH if still needed"
+  ],
+  "ground_truth_rationale": "Irregular cycles are real, but thyroid disease is a plausible alternative cause that must be addressed.",
+  "case_category": "exclusion_positive",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "cycles every 70 days"
+  ]
+}

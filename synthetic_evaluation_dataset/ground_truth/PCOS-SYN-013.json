@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-013",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 36
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "supported"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Cycle frequency or objective ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Adult FNPO supports C3; the other criteria cannot be inferred.",
+  "case_category": "incomplete",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "22 follicles in one ovary"
+  ]
+}

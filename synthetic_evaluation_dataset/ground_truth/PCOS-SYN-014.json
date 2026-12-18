@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-014",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 29
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_causes_not_excluded",
+  "missing_information": [
+    "Exclusion of alternative causes",
+    "C3 not measured, although it is not needed once C1 and C2 and exclusions are established"
+  ],
+  "ground_truth_rationale": "Two phenotypic criteria are present, but the guideline requires exclusion of other causes before a PCOS assessment.",
+  "case_category": "incomplete_exclusions",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "cycles every 50 days",
+    "mFG score of 8"
+  ]
+}

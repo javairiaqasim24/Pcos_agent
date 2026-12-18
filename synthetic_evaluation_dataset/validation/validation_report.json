@@ -1,0 +1,29 @@
+{
+  "generated_at": "2026-11-03T05:57:29.828708+00:00",
+  "status": "PASS",
+  "checks": {
+    "case_count": 60,
+    "unique_ids": 60,
+    "adult_cases": 60,
+    "model_input_allowed_fields_only": true,
+    "label_counts": {
+      "C1": {
+        "supported": 24,
+        "unsupported": 16,
+        "indeterminate": 20
+      },
+      "C2": {
+        "supported": 18,
+        "unsupported": 17,
+        "indeterminate": 25
+      },
+      "C3": {
+        "indeterminate": 38,
+        "supported": 13,
+        "unsupported": 9
+      }
+    }
+  },
+  "errors": [],
+  "warnings": []
+}

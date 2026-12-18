@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-015",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 35
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "indeterminate",
+    "C3": "supported"
+  },
+  "overall_assessment": "alternative_causes_not_excluded",
+  "missing_information": [
+    "Clinical or biochemical hyperandrogenism assessment",
+    "17-hydroxyprogesterone and FSH or clinically appropriate exclusions"
+  ],
+  "ground_truth_rationale": "C1 and C3 are supported, but exclusions are incomplete.",
+  "case_category": "incomplete_exclusions",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "five cycles per year",
+    "ovarian volume of 12 mL"
+  ]
+}

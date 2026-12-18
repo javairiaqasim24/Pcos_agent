@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "source_id": "teede_2023_pcos_guideline",
+      "title": "International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome 2023",
+      "authors": "Teede HJ et al., on behalf of the International PCOS Network",
+      "publisher": "Monash University",
+      "year": 2023,
+      "doi": "10.26180/24003834.v1",
+      "official_url": "https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf",
+      "local_source_sha256": "d2d34e8e978f045ea0513a9d5900d68af867e4599224e909d8ba5c8fb01e2fc1",
+      "page_number_policy": "pdf_page is the 1-based physical page in the official PDF; printed page numbers are six lower in the recommendation summary."
+    }
+  ]
+}

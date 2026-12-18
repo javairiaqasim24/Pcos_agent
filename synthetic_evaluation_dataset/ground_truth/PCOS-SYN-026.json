@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-026",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 33
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "FNPO of at least 20 in one adult ovary meets the PCOM threshold.",
+  "case_category": "borderline_pcom",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "regular 29-day cycles",
+    "normal androgens",
+    "exactly 20 follicles in the right ovary"
+  ]
+}

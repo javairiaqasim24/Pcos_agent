@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-056",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 30
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_met_with_testing_caution",
+  "missing_information": [
+    "Both AMH and ultrasound were performed; the guideline recommends using one, not both, to limit overdiagnosis"
+  ],
+  "ground_truth_rationale": "C1 and C3 are supported, but performing both PCOM tests is discouraged.",
+  "case_category": "over_testing",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "cycles every 60 days",
+    "normal androgen assessment",
+    "ultrasound shows 23 follicles in one ovary",
+    "AMH exceeds an assay-specific cutoff"
+  ]
+}

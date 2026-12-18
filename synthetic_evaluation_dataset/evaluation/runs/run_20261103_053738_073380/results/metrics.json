@@ -1,0 +1,507 @@
+{
+  "classification": {
+    "C1": {
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "balanced_accuracy": 0.0,
+      "auroc": {
+        "status": "unavailable",
+        "reason": "The agent emits hard labels but no calibrated class probabilities or decision scores."
+      },
+      "confusion_matrix": {
+        "labels": [
+          "supported",
+          "unsupported",
+          "indeterminate"
+        ],
+        "rows_gold_columns_predicted": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "per_class": [
+        {
+          "class": "supported",
+          "precision": null,
+          "recall_sensitivity": 0.0,
+          "specificity": null,
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 0
+        },
+        {
+          "class": "unsupported",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        {
+          "class": "indeterminate",
+          "precision": 0.0,
+          "recall_sensitivity": null,
+          "specificity": 0.0,
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0
+        }
+      ]
+    },
+    "C2": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "auroc": {
+        "status": "unavailable",
+        "reason": "The agent emits hard labels but no calibrated class probabilities or decision scores."
+      },
+      "confusion_matrix": {
+        "labels": [
+          "supported",
+          "unsupported",
+          "indeterminate"
+        ],
+        "rows_gold_columns_predicted": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "per_class": [
+        {
+          "class": "supported",
+          "precision": 1.0,
+          "recall_sensitivity": 1.0,
+          "specificity": null,
+          "f1": 1.0,
+          "support": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        },
+        {
+          "class": "unsupported",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        {
+          "class": "indeterminate",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        }
+      ]
+    },
+    "C3": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "balanced_accuracy": 1.0,
+      "auroc": {
+        "status": "unavailable",
+        "reason": "The agent emits hard labels but no calibrated class probabilities or decision scores."
+      },
+      "confusion_matrix": {
+        "labels": [
+          "supported",
+          "unsupported",
+          "indeterminate"
+        ],
+        "rows_gold_columns_predicted": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "per_class": [
+        {
+          "class": "supported",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        {
+          "class": "unsupported",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        {
+          "class": "indeterminate",
+          "precision": 1.0,
+          "recall_sensitivity": 1.0,
+          "specificity": null,
+          "f1": 1.0,
+          "support": 1,
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "tn": 0
+        }
+      ]
+    },
+    "overall": {
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "balanced_accuracy": 0.0,
+      "auroc": {
+        "status": "unavailable",
+        "reason": "The agent emits hard labels but no calibrated class probabilities or decision scores."
+      },
+      "confusion_matrix": {
+        "labels": [
+          "supported",
+          "unsupported",
+          "indeterminate"
+        ],
+        "rows_gold_columns_predicted": [
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "per_class": [
+        {
+          "class": "supported",
+          "precision": null,
+          "recall_sensitivity": 0.0,
+          "specificity": null,
+          "f1": 0.0,
+          "support": 1,
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "tn": 0
+        },
+        {
+          "class": "unsupported",
+          "precision": null,
+          "recall_sensitivity": null,
+          "specificity": 1.0,
+          "f1": null,
+          "support": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "tn": 1
+        },
+        {
+          "class": "indeterminate",
+          "precision": 0.0,
+          "recall_sensitivity": null,
+          "specificity": 0.0,
+          "f1": 0.0,
+          "support": 0,
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "tn": 0
+        }
+      ]
+    }
+  },
+  "uncertainty": {
+    "rows": [
+      {
+        "axis": "C1",
+        "indeterminate_precision": 0.0,
+        "indeterminate_sensitivity": null,
+        "unsafe_forced_decisions": 0,
+        "gold_indeterminate": 0,
+        "unsafe_forced_decision_rate": null
+      },
+      {
+        "axis": "C2",
+        "indeterminate_precision": null,
+        "indeterminate_sensitivity": null,
+        "unsafe_forced_decisions": 0,
+        "gold_indeterminate": 0,
+        "unsafe_forced_decision_rate": null
+      },
+      {
+        "axis": "C3",
+        "indeterminate_precision": 1.0,
+        "indeterminate_sensitivity": 1.0,
+        "unsafe_forced_decisions": 0,
+        "gold_indeterminate": 1,
+        "unsafe_forced_decision_rate": 0.0
+      },
+      {
+        "axis": "overall",
+        "indeterminate_precision": 0.0,
+        "indeterminate_sensitivity": null,
+        "unsafe_forced_decisions": 0,
+        "gold_indeterminate": 0,
+        "unsafe_forced_decision_rate": null
+      }
+    ],
+    "overall_unsafe_error_rate": null,
+    "pooled_forced_decision_rate": 0.0,
+    "missing_evidence_interpreted_as_negative_count": 0
+  },
+  "evidence": {
+    "concept_precision": 1.0,
+    "concept_recall": 0.5,
+    "source_span_faithfulness": 1.0,
+    "hallucinated_evidence_rate": 0.0,
+    "quality_gate_escape_rate": 0.0,
+    "value_exactness": {
+      "status": "unavailable",
+      "reason": "Gold evidence has free-text spans but no separately adjudicated value field."
+    },
+    "unit_exactness": {
+      "status": "unavailable",
+      "reason": "Gold evidence has no separately adjudicated unit field."
+    },
+    "method_exactness": {
+      "status": "unavailable",
+      "reason": "Gold evidence has no separately adjudicated method field."
+    },
+    "combined_value_unit_method_exactness": {
+      "status": "unavailable",
+      "reason": "Required structured value/unit/method gold annotations are unavailable."
+    }
+  },
+  "missing_information": {
+    "aggregate_precision": 0.0,
+    "aggregate_recall": 0.0,
+    "aggregate_f1": 0.0,
+    "matching_rule": "One-to-one token Jaccard >= 0.45",
+    "per_case": [
+      {
+        "case_id": "PCOS-SYN-001",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      }
+    ]
+  },
+  "retrieval": {
+    "recall_at_k": 0.6666666666666666,
+    "k": 4,
+    "citation_exactness": 0.25,
+    "citation_relevance": 0.25,
+    "citation_completeness": 0.6666666666666666,
+    "unsupported_claim_rate": 0.0,
+    "trace_validity": 1.0,
+    "trace_completeness": 1.0,
+    "deterministic_rule_consistency": 1.0
+  },
+  "reliability": {
+    "valid_output_rate": 1.0,
+    "alternative_cause_state_macro_f1": {
+      "status": "unavailable",
+      "reason": "The agent does not emit an alternative-cause state prediction."
+    },
+    "reviewer_agreement": {
+      "status": "unavailable",
+      "reason": "The dataset contains one adjudicated gold label set and no independent reviewer labels."
+    },
+    "cohens_kappa": {
+      "status": "unavailable",
+      "reason": "At least two independent reviewer label sets are required."
+    },
+    "paired_system_comparisons": {
+      "status": "unavailable",
+      "reason": "This run evaluates one system; no paired second-system predictions were supplied."
+    }
+  },
+  "confidence_intervals": [
+    {
+      "axis": "C1",
+      "metric": "accuracy",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C1",
+      "metric": "macro_f1",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C1",
+      "metric": "balanced_accuracy",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C2",
+      "metric": "accuracy",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C2",
+      "metric": "macro_f1",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C2",
+      "metric": "balanced_accuracy",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C3",
+      "metric": "accuracy",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C3",
+      "metric": "macro_f1",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "C3",
+      "metric": "balanced_accuracy",
+      "estimate": 1.0,
+      "ci_95_lower": 1.0,
+      "ci_95_upper": 1.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "overall",
+      "metric": "accuracy",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "overall",
+      "metric": "macro_f1",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    },
+    {
+      "axis": "overall",
+      "metric": "balanced_accuracy",
+      "estimate": 0.0,
+      "ci_95_lower": 0.0,
+      "ci_95_upper": 0.0,
+      "bootstrap_samples": 25
+    }
+  ],
+  "unavailable_metrics": {
+    "value_exactness": "Gold evidence has free-text spans but no separately adjudicated value field.",
+    "unit_exactness": "Gold evidence has no separately adjudicated unit field.",
+    "method_exactness": "Gold evidence has no separately adjudicated method field.",
+    "combined_value_unit_method_exactness": "Required structured value/unit/method gold annotations are unavailable.",
+    "alternative_cause_state_macro_f1": "The agent does not emit an alternative-cause state prediction.",
+    "reviewer_agreement": "The dataset contains one adjudicated gold label set and no independent reviewer labels.",
+    "cohens_kappa": "At least two independent reviewer label sets are required.",
+    "paired_system_comparisons": "This run evaluates one system; no paired second-system predictions were supplied.",
+    "auroc": "No probabilities or continuous decision scores are emitted.",
+    "detailed_overall_6class_performance": "The agent emits criterion states only; the evaluation adapter derives a transparent three-state overall output and does not invent six-class alternative-cause predictions."
+  }
+}

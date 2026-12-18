@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-041",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 32
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Urgent evaluation for an androgen-secreting ovarian or adrenal process",
+    "PCOM is not needed for the immediate differential"
+  ],
+  "ground_truth_rationale": "C1 and C2 features are present, but rapid virilization and marked testosterone require investigation beyond PCOS.",
+  "case_category": "red_flag",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "Cycles stopped six months ago",
+    "rapidly progressive hirsutism",
+    "Testosterone is more than three times the laboratory upper limit"
+  ]
+}

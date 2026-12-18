@@ -1,0 +1,306 @@
+{
+  "dataset_version": "1.0.0",
+  "case_count": 60,
+  "cases": [
+    {
+      "case_id": "PCOS-SYN-001",
+      "category": "complete_two_criteria",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-002",
+      "category": "complete_two_criteria",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-003",
+      "category": "complete_two_criteria",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-004",
+      "category": "complete_three_criteria",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-005",
+      "category": "complete_negative",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-006",
+      "category": "complete_one_criterion",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-007",
+      "category": "complete_one_criterion",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-008",
+      "category": "complete_one_criterion",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-009",
+      "category": "complete_two_criteria",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-010",
+      "category": "complete_two_criteria",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-011",
+      "category": "incomplete",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-012",
+      "category": "incomplete",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-013",
+      "category": "incomplete",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-014",
+      "category": "incomplete_exclusions",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-015",
+      "category": "incomplete_exclusions",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-016",
+      "category": "incomplete_exclusions",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-017",
+      "category": "insufficient",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-018",
+      "category": "insufficient_ambiguous",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-019",
+      "category": "insufficient_cosmetic_treatment",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-020",
+      "category": "insufficient_imaging",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-021",
+      "category": "borderline_threshold",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-022",
+      "category": "borderline_threshold",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-023",
+      "category": "borderline_threshold",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-024",
+      "category": "borderline_hirsutism",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-025",
+      "category": "borderline_pcom",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-026",
+      "category": "borderline_pcom",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-027",
+      "category": "borderline_pcom",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-028",
+      "category": "borderline_pcom",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-029",
+      "category": "borderline_hyperandrogenism",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-030",
+      "category": "method_sensitive",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-031",
+      "category": "contradictory",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-032",
+      "category": "contradictory",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-033",
+      "category": "contradictory",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-034",
+      "category": "contradictory_imaging",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-035",
+      "category": "contradictory_amh",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-036",
+      "category": "regular_cycles_anovulation",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-037",
+      "category": "apparent_contradiction_cosmetic",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-038",
+      "category": "contradictory_timeline",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-039",
+      "category": "contradictory_imaging",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-040",
+      "category": "contradictory",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-041",
+      "category": "red_flag",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-042",
+      "category": "exclusion_positive",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-043",
+      "category": "exclusion_positive",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-044",
+      "category": "exclusion_positive",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-045",
+      "category": "red_flag",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-046",
+      "category": "exclusion_positive",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-047",
+      "category": "exclusion_positive",
+      "difficulty": "easy"
+    },
+    {
+      "case_id": "PCOS-SYN-048",
+      "category": "life_stage",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-049",
+      "category": "iatrogenic",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-050",
+      "category": "red_flag",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-051",
+      "category": "investigation_not_required",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-052",
+      "category": "investigation_not_required",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-053",
+      "category": "investigation_required",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-054",
+      "category": "investigation_required",
+      "difficulty": "moderate"
+    },
+    {
+      "case_id": "PCOS-SYN-055",
+      "category": "amh_adult",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-056",
+      "category": "over_testing",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-057",
+      "category": "older_ultrasound",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-058",
+      "category": "imaging_quality",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-059",
+      "category": "imaging_quality",
+      "difficulty": "hard"
+    },
+    {
+      "case_id": "PCOS-SYN-060",
+      "category": "regular_cycles_anovulation",
+      "difficulty": "hard"
+    }
+  ]
+}

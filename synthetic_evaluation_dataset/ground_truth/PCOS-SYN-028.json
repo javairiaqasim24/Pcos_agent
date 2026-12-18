@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-028",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 39
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "The adult older-technology volume threshold is at least 10 mL.",
+  "case_category": "borderline_pcom",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "regular cycles",
+    "no hyperandrogenism",
+    "ovarian volume exactly 10.0 mL in one ovary"
+  ]
+}

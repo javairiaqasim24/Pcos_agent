@@ -1,0 +1,16 @@
+{
+  "run_id": "run_20261103_081810_099241",
+  "created_at_utc": "2026-11-03T09:42:10.015829+00:00",
+  "python": "3.13.1 (tags/v3.13.1:0671451, Dec  3 2024, 19:06:28) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "win32",
+  "command": [
+    "synthetic_evaluation_dataset\\evaluation\\run_evaluation.py",
+    "--backend",
+    "ollama",
+    "--model",
+    "gemma3:4b",
+    "--bootstrap-samples",
+    "1000"
+  ],
+  "leakage_control": "Predictions and raw traces were finalized before gold/evidence files were loaded."
+}

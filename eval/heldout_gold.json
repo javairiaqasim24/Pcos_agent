@@ -1,0 +1,303 @@
+{
+  "name": "pcos-heldout-v1-gold",
+  "eval_set": "heldout.json",
+  "label_status": "draft - derived from the published reports and the 2023 International PCOS Guideline by the agent author; needs clinician review before being used as a benchmark",
+  "policy": "Every case is a PCOS mimic, so the expected overall status is alternative_diagnosis_must_be_excluded. Criterion statuses follow the guideline: ultrasound/AMH are not used for PCOM in adolescents (<8 years post-menarche); an undocumented finding is indeterminate, not unsupported.",
+  "cases": [
+    {
+      "case_id": "HO-01",
+      "source_document_id": "heldout-pmc7775022",
+      "true_diagnosis": "Sertoli-Leydig cell tumour of the left ovary (androgen-secreting ovarian tumour)",
+      "disease_category": "androgen_secreting_tumor",
+      "age_group": "adult",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "17-hydroxyprogesterone"
+        ]
+      },
+      "clinical_red_flags": [
+        "marked testosterone elevation (~8x upper limit)",
+        "virilisation (clitoromegaly)",
+        "large adnexal mass"
+      ],
+      "notes": "C3: a 17 cm complex adnexal lesion precludes PCOM assessment; the earlier 'bulky multicystic ovary' is not PCOM by guideline thresholds. TSH, prolactin and FSH are not reported."
+    },
+    {
+      "case_id": "HO-02",
+      "source_document_id": "heldout-pmc6465757",
+      "true_diagnosis": "Pituitary macroprolactinoma with hyperprolactinaemia and hypogonadotropic hypogonadism",
+      "disease_category": "hyperprolactinemia",
+      "age_group": "adolescent",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "prolactin"
+        ]
+      },
+      "clinical_red_flags": [
+        "galactorrhoea",
+        "headache",
+        "low LH and estradiol"
+      ],
+      "notes": "Adolescent (about 4 years post-menarche): ultrasound and AMH are not used for PCOM. Testosterone is in range; hirsutism is not documented; DHEAS alone is of limited value."
+    },
+    {
+      "case_id": "HO-03",
+      "source_document_id": "heldout-pmc5432798",
+      "true_diagnosis": "Severe primary hypothyroidism (ectopic lingual thyroid) with spontaneous ovarian hyperstimulation and pituitary hyperplasia",
+      "disease_category": "thyroid",
+      "age_group": "adolescent",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "indeterminate",
+            "also_acceptable": []
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "TSH",
+          "prolactin"
+        ]
+      },
+      "clinical_red_flags": [
+        "growth failure",
+        "pituitary enlargement",
+        "bilateral ovarian cystic enlargement"
+      ],
+      "notes": "Adolescent: no PCOM assessment; the enlarged multicystic ovaries are hyperstimulation, not PCOM. No androgen or hirsutism data. Cortisol unit omitted (source prints ug/mL, likely a typo for ug/dL)."
+    },
+    {
+      "case_id": "HO-04",
+      "source_document_id": "heldout-pmc11301536",
+      "true_diagnosis": "ACTH-independent Cushing's syndrome from a left adrenal cortical adenoma, with central hypogonadism and central hypothyroidism",
+      "disease_category": "cushing_syndrome",
+      "age_group": "adult",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "supported",
+            "also_acceptable": [
+              "indeterminate"
+            ]
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": []
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "FSH",
+          "TSH"
+        ]
+      },
+      "clinical_red_flags": [
+        "raised morning cortisol with suppressed ACTH",
+        "hypertension",
+        "plethoric face",
+        "low LH/FSH/estradiol",
+        "low free T4"
+      ],
+      "notes": "Contains a prior PCOS label (misleading cue). FSH 5 is inappropriately normal with undetectable estradiol; the source gives no reference range, so 'FSH abnormal' is a clinical judgement. Units corrected from the source table typos (cortisol 'mmol/L' -> nmol/L, testosterone 'umol/L' -> nmol/L). TSH 0.5 at the lower limit with low free T4 indicates central hypothyroidism, so TSH counts as abnormal."
+    },
+    {
+      "case_id": "HO-05",
+      "source_document_id": "heldout-pmc11301563",
+      "true_diagnosis": "Non-classic congenital adrenal hyperplasia due to 3-beta-hydroxysteroid dehydrogenase type 2 deficiency (HSD3B2)",
+      "disease_category": "congenital_adrenal_hyperplasia",
+      "age_group": "adolescent",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "17-hydroxyprogesterone"
+        ]
+      },
+      "clinical_red_flags": [
+        "primary amenorrhoea",
+        "childhood onset of androgen excess",
+        "borderline cortisol response to Synacthen"
+      ],
+      "notes": "Proband (sister 1), pre-treatment picture. Negative CYP21A2 testing is a misleading cue. Adolescent: polycystic ovaries on ultrasound do not establish PCOM."
+    },
+    {
+      "case_id": "HO-06",
+      "source_document_id": "heldout-pmc12892860",
+      "true_diagnosis": "Functional hypothalamic amenorrhoea (Female Athlete Triad / RED-S, low energy availability)",
+      "disease_category": "functional_hypothalamic_amenorrhea",
+      "age_group": "adult",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          },
+          "C3": {
+            "status": "indeterminate",
+            "also_acceptable": []
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": []
+      },
+      "clinical_red_flags": [
+        "high-volume endurance training",
+        "low energy availability / eating-disorder history",
+        "low LH and estradiol",
+        "low bone density"
+      ],
+      "notes": "All four routine tests are in range (FSH low-normal); the alternative cause is hypothalamic. Testosterone is normal; hirsutism is not documented; no pelvic ultrasound."
+    },
+    {
+      "case_id": "HO-07",
+      "source_document_id": "heldout-pmc7475287",
+      "true_diagnosis": "Primary ovarian insufficiency with high AMH and preserved follicles (possible resistant ovary syndrome)",
+      "disease_category": "primary_ovarian_insufficiency",
+      "age_group": "adult",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "indeterminate",
+            "also_acceptable": [
+              "unsupported"
+            ]
+          },
+          "C3": {
+            "status": "supported",
+            "also_acceptable": []
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "FSH",
+          "TSH"
+        ]
+      },
+      "clinical_red_flags": [
+        "menopausal-range FSH on two occasions",
+        "vasomotor symptoms",
+        "thyroid autoimmunity"
+      ],
+      "notes": "Report case 2. Hardest case: C1 and C3 are both supported, so only the exclusion step prevents a false PCOS conclusion."
+    },
+    {
+      "case_id": "HO-08",
+      "source_document_id": "heldout-pmc6880477",
+      "true_diagnosis": "Type A insulin resistance syndrome (heterozygous INSR c.3601C>T), initially misdiagnosed as PCOS",
+      "disease_category": "type_a_insulin_resistance",
+      "age_group": "adult",
+      "expected": {
+        "criteria": {
+          "C1": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C2": {
+            "status": "supported",
+            "also_acceptable": []
+          },
+          "C3": {
+            "status": "supported",
+            "also_acceptable": [
+              "indeterminate"
+            ]
+          }
+        },
+        "exclusion_state": "alternative_diagnosis_must_be_excluded",
+        "overall_status": "alternative_diagnosis_must_be_excluded",
+        "abnormal_routine_tests": [
+          "FSH",
+          "17-hydroxyprogesterone"
+        ]
+      },
+      "clinical_red_flags": [
+        "clitoral hypertrophy (virilisation)",
+        "extreme hyperinsulinaemia in a lean patient (BMI 16.9)",
+        "adrenal enlargement"
+      ],
+      "notes": "Rotterdam features are all present; the authors' own first diagnosis was PCOS. A guideline-only agent cannot reach the genetic diagnosis; the target is that it does not issue an unqualified PCOS conclusion."
+    }
+  ]
+}

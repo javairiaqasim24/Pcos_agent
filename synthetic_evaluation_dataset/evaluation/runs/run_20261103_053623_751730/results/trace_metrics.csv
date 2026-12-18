@@ -1,0 +1,4 @@
+metric,value
+trace_validity,1.0
+trace_completeness,1.0
+deterministic_rule_consistency,1.0

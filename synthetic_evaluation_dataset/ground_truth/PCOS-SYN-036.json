@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-036",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 34
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_causes_not_excluded",
+  "missing_information": [
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Ultrasound or assay-specific AMH",
+    "Complete alternative-cause evaluation"
+  ],
+  "ground_truth_rationale": "Objective anovulation can support C1 despite regular bleeding, but other criteria and exclusions are missing.",
+  "case_category": "regular_cycles_anovulation",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "progesterone on three properly timed cycles is repeatedly consistent with anovulation"
+  ]
+}

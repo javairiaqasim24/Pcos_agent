@@ -1,0 +1,4 @@
+case_id,category,difficulty,gold_C1,gold_C2,gold_C3,pred_C1,pred_C2,pred_C3,gold_overall_detailed,gold_overall_3state,pred_overall_3state,all_criteria_correct,trace_valid,retrieval_complete
+PCOS-SYN-001,complete_two_criteria,easy,supported,supported,indeterminate,indeterminate,supported,indeterminate,pcos_criteria_met,supported,indeterminate,False,True,False
+PCOS-SYN-002,complete_two_criteria,easy,supported,unsupported,supported,supported,indeterminate,indeterminate,pcos_criteria_met,supported,indeterminate,False,True,False
+PCOS-SYN-003,complete_two_criteria,easy,unsupported,supported,supported,indeterminate,indeterminate,indeterminate,pcos_criteria_met,supported,indeterminate,False,True,False

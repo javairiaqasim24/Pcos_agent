@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-027",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 39
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "With older technology and inadequate counts, 9.9 mL is below the 10 mL volume threshold.",
+  "case_category": "borderline_pcom",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "regular cycles",
+    "no hyperandrogenism",
+    "ovarian volume 9.9 mL bilaterally"
+  ]
+}

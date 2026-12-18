@@ -1,0 +1,10 @@
+{
+  "backend": "deterministic",
+  "model": null,
+  "base_url": null,
+  "limit": 3,
+  "bootstrap_samples": 100,
+  "seed": 20261103,
+  "retrieval_top_k": 4,
+  "no_figures": false
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-016",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 22
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "supported",
+    "C3": "supported"
+  },
+  "overall_assessment": "alternative_causes_not_excluded",
+  "missing_information": [
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "C2 and C3 are supported, but an overall PCOS assessment must wait for exclusions.",
+  "case_category": "incomplete_exclusions",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "regular 28-day cycles",
+    "hirsutism",
+    "25 follicles in one ovary"
+  ]
+}

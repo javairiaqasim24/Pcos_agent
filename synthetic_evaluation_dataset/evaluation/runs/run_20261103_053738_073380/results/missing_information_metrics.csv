@@ -1,0 +1,2 @@
+case_id,tp,fp,fn,precision,recall,f1
+PCOS-SYN-001,0,2,1,0.0,0.0,0.0

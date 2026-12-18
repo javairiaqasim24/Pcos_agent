@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-034",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 33
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Valid standardized follicle count or ovarian volume",
+    "Cycle frequency or ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "The only apparently positive count was explicitly invalidated.",
+  "case_category": "contradictory_imaging",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

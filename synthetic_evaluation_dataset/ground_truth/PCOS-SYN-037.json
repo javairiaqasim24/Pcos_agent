@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-037",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 28
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [
+    "C3 not measured, but not required"
+  ],
+  "ground_truth_rationale": "Self-reported unwanted excess hair remains important because treatment can lower the observed score; C1 and C2 are established.",
+  "case_category": "apparent_contradiction_cosmetic",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "cycles every 55 days",
+    "reports hirsutism"
+  ]
+}

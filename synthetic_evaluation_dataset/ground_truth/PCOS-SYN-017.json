@@ -1,0 +1,26 @@
+{
+  "case_id": "PCOS-SYN-017",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 40
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Cycle frequency or objective ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Ultrasound or assay-specific AMH",
+    "Medication history",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "No criterion can be assessed from an empty clinical history.",
+  "case_category": "insufficient",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

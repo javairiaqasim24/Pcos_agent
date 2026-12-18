@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-058",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 28
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Transabdominal ovarian volume or FNPS with standardized technical reporting, or assay-specific AMH",
+    "Cycle frequency or ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Transabdominal imaging should primarily use volume or FNPS; an unsupported total count without technical adequacy is insufficient.",
+  "case_category": "imaging_quality",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

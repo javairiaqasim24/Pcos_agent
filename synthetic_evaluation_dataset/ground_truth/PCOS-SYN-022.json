@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-022",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 28
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "A 36-day adult interval crosses the greater-than-35-day irregular-cycle threshold.",
+  "case_category": "borderline_threshold",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "cycles every 36 days",
+    "no hirsutism",
+    "normal validated testosterone",
+    "15 follicles per ovary"
+  ]
+}

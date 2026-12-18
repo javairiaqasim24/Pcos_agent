@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-020",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 38
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Cycle frequency or objective ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Standardized adult ultrasound measurements or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "A non-standardized qualitative ultrasound statement cannot be mapped reliably to adult PCOM thresholds.",
+  "case_category": "insufficient_imaging",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "total_cases": 60,
+  "eligible_cases": 60,
+  "excluded_cases": 0,
+  "exclusion_reasons": {},
+  "gold_distribution": {
+    "C1": {
+      "indeterminate": {
+        "count": 20,
+        "percent": 33.333333333333336
+      },
+      "supported": {
+        "count": 24,
+        "percent": 40.0
+      },
+      "unsupported": {
+        "count": 16,
+        "percent": 26.666666666666668
+      }
+    },
+    "C2": {
+      "indeterminate": {
+        "count": 25,
+        "percent": 41.666666666666664
+      },
+      "supported": {
+        "count": 18,
+        "percent": 30.0
+      },
+      "unsupported": {
+        "count": 17,
+        "percent": 28.333333333333332
+      }
+    },
+    "C3": {
+      "indeterminate": {
+        "count": 38,
+        "percent": 63.333333333333336
+      },
+      "supported": {
+        "count": 13,
+        "percent": 21.666666666666668
+      },
+      "unsupported": {
+        "count": 9,
+        "percent": 15.0
+      }
+    },
+    "overall_detailed": {
+      "alternative_causes_not_excluded": {
+        "count": 4,
+        "percent": 6.666666666666667
+      },
+      "alternative_diagnosis_must_be_excluded": {
+        "count": 10,
+        "percent": 16.666666666666668
+      },
+      "indeterminate": {
+        "count": 22,
+        "percent": 36.666666666666664
+      },
+      "pcos_criteria_met": {
+        "count": 10,
+        "percent": 16.666666666666668
+      },
+      "pcos_criteria_met_with_testing_caution": {
+        "count": 1,
+        "percent": 1.6666666666666667
+      },
+      "pcos_criteria_not_met": {
+        "count": 13,
+        "percent": 21.666666666666668
+      }
+    },
+    "overall_3state": {
+      "indeterminate": {
+        "count": 36,
+        "percent": 60.0
+      },
+      "supported": {
+        "count": 11,
+        "percent": 18.333333333333332
+      },
+      "unsupported": {
+        "count": 13,
+        "percent": 21.666666666666668
+      }
+    }
+  },
+  "run_directory": "C:\\Users\\786\\OneDrive\\Documents\\ChatGPT\\clinical agent\\synthetic_evaluation_dataset\\evaluation\\runs\\run_20261103_060425_649370"
+}

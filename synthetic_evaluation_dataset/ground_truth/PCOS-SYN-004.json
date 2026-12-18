@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-004",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 34
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [],
+  "ground_truth_rationale": "All three adult criteria are explicitly supported and common alternative causes were assessed.",
+  "case_category": "complete_three_criteria",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "six menstrual cycles per year",
+    "mFG score of 7",
+    "23 follicles in one ovary"
+  ]
+}

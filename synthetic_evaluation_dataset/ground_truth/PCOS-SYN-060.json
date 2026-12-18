@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-060",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 36
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [
+    "C3 is not required because objective C1 and clinical C2 are established"
+  ],
+  "ground_truth_rationale": "The guideline recognizes ovulatory dysfunction with regular cycles; confirmed anovulation and hirsutism provide two criteria.",
+  "case_category": "regular_cycles_anovulation",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "progesterone confirming anovulation",
+    "hirsutism with mFG 7"
+  ]
+}

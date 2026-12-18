@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-007",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 27
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "supported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "Only clinical hyperandrogenism is supported.",
+  "case_category": "complete_one_criterion",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "regular 30-day cycles",
+    "hirsutism with mFG 9",
+    "10 follicles per ovary and 6 mL volumes"
+  ]
+}

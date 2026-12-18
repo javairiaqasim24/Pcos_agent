@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Source PDFs are copyrighted or separately licensed: keep them local, track only the manifest.
+data/**/*.pdf
+data/index.json
+data/**/*.csv
+!sources/*.json
+
+# Derived artifacts (never commit; the vector store lives outside the repo by design).
+chroma/
+*.sqlite3
+docling-cache/
+markdown-review/
+reports/
+traces/*.json
+!traces/.gitkeep
+.env

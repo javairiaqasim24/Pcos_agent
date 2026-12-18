@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-044",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 24
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "supported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Confirm or exclude non-classic congenital adrenal hyperplasia"
+  ],
+  "ground_truth_rationale": "Two PCOS-like features are present, but elevated 17-OHP requires an alternative diagnosis evaluation.",
+  "case_category": "exclusion_positive",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "irregular cycles",
+    "hirsutism"
+  ]
+}

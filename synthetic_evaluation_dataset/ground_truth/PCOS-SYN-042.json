@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-042",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 27
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Evaluation and management of hyperprolactinaemia",
+    "Ultrasound or assay-specific AMH if PCOS assessment remains relevant"
+  ],
+  "ground_truth_rationale": "Ovulatory dysfunction is present, but marked hyperprolactinaemia provides an alternative cause.",
+  "case_category": "exclusion_positive",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "amenorrhea",
+    "no hirsutism"
+  ]
+}

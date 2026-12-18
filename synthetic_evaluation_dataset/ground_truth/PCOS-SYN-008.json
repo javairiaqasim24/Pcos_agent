@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-008",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 32
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "Only adult PCOM is supported.",
+  "case_category": "complete_one_criterion",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "regular 27-day cycles",
+    "no hirsutism",
+    "normal testosterone",
+    "21 follicles in the left ovary"
+  ]
+}

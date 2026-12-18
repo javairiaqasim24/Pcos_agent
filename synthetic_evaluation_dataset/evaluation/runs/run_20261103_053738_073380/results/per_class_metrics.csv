@@ -1,0 +1,13 @@
+axis,class,precision,recall_sensitivity,specificity,f1,support,tp,fp,fn,tn
+C1,supported,,0.0,,0.0,1,0,0,1,0
+C1,unsupported,,,1.0,,0,0,0,0,1
+C1,indeterminate,0.0,,0.0,0.0,0,0,1,0,0
+C2,supported,1.0,1.0,,1.0,1,1,0,0,0
+C2,unsupported,,,1.0,,0,0,0,0,1
+C2,indeterminate,,,1.0,,0,0,0,0,1
+C3,supported,,,1.0,,0,0,0,0,1
+C3,unsupported,,,1.0,,0,0,0,0,1
+C3,indeterminate,1.0,1.0,,1.0,1,1,0,0,0
+overall,supported,,0.0,,0.0,1,0,0,1,0
+overall,unsupported,,,1.0,,0,0,0,0,1
+overall,indeterminate,0.0,,0.0,0.0,0,0,1,0,0

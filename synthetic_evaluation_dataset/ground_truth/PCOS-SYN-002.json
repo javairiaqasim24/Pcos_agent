@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-002",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 31
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_met",
+  "missing_information": [],
+  "ground_truth_rationale": "C1 and adult PCOM are supported; both clinical and biochemical hyperandrogenism are explicitly negative.",
+  "case_category": "complete_two_criteria",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "cycles every 45 days",
+    "denies unwanted terminal hair growth",
+    "testosterone are within the laboratory female reference ranges",
+    "24 follicles in the right ovary"
+  ]
+}

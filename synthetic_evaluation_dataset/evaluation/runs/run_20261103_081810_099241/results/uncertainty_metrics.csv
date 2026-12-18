@@ -1,0 +1,5 @@
+axis,indeterminate_precision,indeterminate_sensitivity,unsafe_forced_decisions,gold_indeterminate,unsafe_forced_decision_rate
+C1,0.8947368421052632,0.85,3,20,0.15
+C2,0.7777777777777778,0.84,4,25,0.16
+C3,1.0,0.8157894736842105,7,38,0.18421052631578946
+overall,0.9,1.0,0,36,0.0

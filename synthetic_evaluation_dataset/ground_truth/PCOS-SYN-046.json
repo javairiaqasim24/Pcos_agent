@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-046",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 21
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "alternative_diagnosis_must_be_excluded",
+  "missing_information": [
+    "Evaluation for functional hypothalamic hypogonadism",
+    "Ovarian assessment only if the PCOS question remains"
+  ],
+  "ground_truth_rationale": "Amenorrhea is present, but low gonadotropins, low weight, and intensive exercise suggest hypothalamic hypogonadism.",
+  "case_category": "exclusion_positive",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "amenorrhea",
+    "no hirsutism"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "case_id": "PCOS-SYN-055",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 25
+  },
+  "labels": {
+    "C1": "unsupported",
+    "C2": "unsupported",
+    "C3": "supported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "AMH can define adult PCOM but must not be used as a single test to diagnose PCOS; only one criterion is present.",
+  "case_category": "amh_adult",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "regular cycles",
+    "no hirsutism or biochemical hyperandrogenism",
+    "AMH exceeds the validated assay- and population-specific adult cutoff"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "PCOS-SYN-039",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 23
+  },
+  "labels": {
+    "C1": "indeterminate",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Reconciled standardized ovarian assessment",
+    "Cycle frequency or ovulation evidence",
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "Conflicting ovarian volumes around the diagnostic threshold prevent a dependable C3 label.",
+  "case_category": "contradictory_imaging",
+  "difficulty": "hard",
+  "relevant_clinical_observations": [
+    "No criterion-specific clinical observation was supplied."
+  ]
+}

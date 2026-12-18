@@ -1,0 +1,13 @@
+axis,metric,estimate,ci_95_lower,ci_95_upper,bootstrap_samples
+C1,accuracy,0.0,0.0,0.0,25
+C1,macro_f1,0.0,0.0,0.0,25
+C1,balanced_accuracy,0.0,0.0,0.0,25
+C2,accuracy,1.0,1.0,1.0,25
+C2,macro_f1,1.0,1.0,1.0,25
+C2,balanced_accuracy,1.0,1.0,1.0,25
+C3,accuracy,1.0,1.0,1.0,25
+C3,macro_f1,1.0,1.0,1.0,25
+C3,balanced_accuracy,1.0,1.0,1.0,25
+overall,accuracy,0.0,0.0,0.0,25
+overall,macro_f1,0.0,0.0,0.0,25
+overall,balanced_accuracy,0.0,0.0,0.0,25

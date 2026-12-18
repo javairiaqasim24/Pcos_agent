@@ -1,0 +1,6 @@
+metric,value
+valid_output_rate,1.0
+alternative_cause_state_macro_f1,unavailable
+reviewer_agreement,unavailable
+cohens_kappa,unavailable
+paired_system_comparisons,unavailable

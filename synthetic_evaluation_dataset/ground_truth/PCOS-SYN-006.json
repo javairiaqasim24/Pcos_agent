@@ -1,0 +1,23 @@
+{
+  "case_id": "PCOS-SYN-006",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 30
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "unsupported"
+  },
+  "overall_assessment": "pcos_criteria_not_met",
+  "missing_information": [],
+  "ground_truth_rationale": "Only ovulatory dysfunction is supported; the other two criteria are explicitly unsupported.",
+  "case_category": "complete_one_criterion",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "cycles every 60 days",
+    "no hirsutism",
+    "normal validated total and free testosterone",
+    "14 follicles per ovary and volumes of 7 mL"
+  ]
+}

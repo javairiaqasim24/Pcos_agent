@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-053",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 31
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "unsupported",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Adult ultrasound or assay-specific AMH is needed because only C1 is present"
+  ],
+  "ground_truth_rationale": "With only irregular cycles, an adult needs C3 assessment to determine whether two criteria are present.",
+  "case_category": "investigation_required",
+  "difficulty": "moderate",
+  "relevant_clinical_observations": [
+    "cycles every 50 days",
+    "no hirsutism",
+    "normal validated testosterone"
+  ]
+}

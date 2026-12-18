@@ -1,0 +1,24 @@
+{
+  "case_id": "PCOS-SYN-011",
+  "population": {
+    "life_stage": "adult",
+    "age_years": 28
+  },
+  "labels": {
+    "C1": "supported",
+    "C2": "indeterminate",
+    "C3": "indeterminate"
+  },
+  "overall_assessment": "indeterminate",
+  "missing_information": [
+    "Clinical or biochemical hyperandrogenism assessment",
+    "Ultrasound or assay-specific AMH",
+    "Exclusion of alternative causes"
+  ],
+  "ground_truth_rationale": "C1 is explicit; silence about C2 and C3 is not negative evidence.",
+  "case_category": "incomplete",
+  "difficulty": "easy",
+  "relevant_clinical_observations": [
+    "cycles every 48 to 65 days"
+  ]
+}
