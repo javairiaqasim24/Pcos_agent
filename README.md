@@ -39,6 +39,78 @@ Patient facts come **only** from the narrative. Evidence extraction, missing-inf
 
 **Licensing.** Guideline PDFs other than the Monash guideline are recorded as `copyright_unverified`: local use only, do not redistribute. Case-report licences come from `sources.csv` (CC BY, CC BY-NC, CC BY-NC-ND, and so on). PDFs, the vector store and Docling caches are git-ignored.
 
+## Setup from a fresh clone
+
+**You need:** Python 3.11–3.13 and git. Plan for about 4 GB of local disk (measured): the venv with CPU PyTorch (1.7 GB), the Hugging Face models (1.8 GB), the vector store (85 MB) and the Docling cache (45 MB). To build the index you also need the source PDFs, which are **not in this repository** (step 5). [Ollama](https://ollama.com) is optional; without it the agent runs deterministic reasoning only.
+
+**1. Clone and create a virtual environment** outside OneDrive or other synced folders.
+
+```powershell
+# Windows (PowerShell)
+git clone https://github.com/javairiaqasim24/Pcos_agent.git
+cd Pcos_agent
+py -3.13 -m venv D:\pcos-agent-local\venv
+D:\pcos-agent-local\venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install torch==2.16.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+pip install -e ".[dev]"
+```
+
+```bash
+# macOS / Linux
+git clone https://github.com/javairiaqasim24/Pcos_agent.git
+cd Pcos_agent
+python3 -m venv ~/pcos-agent-local/venv
+source ~/pcos-agent-local/venv/bin/activate
+python -m pip install --upgrade pip
+pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu   # Linux; on macOS use: pip install torch torchvision
+pip install -e ".[dev]"
+```
+
+**2. Configure.** Copy `.env.example` to `.env` (git-ignored) and set the three storage paths to a local, non-synced folder. Every variable and its default is listed in the file and under [Configuration](#configuration). The agent does not read `.env` by itself, so load it into the shell before running `pcos-agent` or `pytest`:
+
+```powershell
+# Windows (PowerShell): load .env into the current session
+Copy-Item .env.example .env    # then edit .env
+Get-Content .env | Where-Object { $_ -match '^\s*[A-Z_]+=' } | ForEach-Object {
+    $name, $value = $_ -split '=', 2
+    Set-Item "env:$($name.Trim())" ($value -replace '\s+#.*$', '').Trim()
+}
+```
+
+```bash
+# macOS / Linux: load .env into the current shell
+cp .env.example .env           # then edit .env, e.g. PCOS_CHROMA_PATH=$HOME/pcos-agent-local/chroma
+set -a; source .env; set +a
+```
+
+To make the settings permanent instead, use `setx NAME value` on Windows (new shells only) or add `export NAME=value` lines to your shell profile.
+
+**3. Check the install without any data.** The fast tests use small synthetic indexes in temporary folders. Tests that need a source PDF or the real index are skipped when those are missing. `pcos-agent assess` itself needs the ingested index for its citations, so it only works after steps 4–5.
+
+```bash
+pytest -m "not slow"
+```
+
+**4. Get the source PDFs.** Copyrighted and separately licensed PDFs are git-ignored, so a clone contains only `sources/manifest.json`. That file lists each document's path under `data/`, title, URL, DOI, PMID/PMCID and SHA-256.
+
+- Primary guideline: `pcos-agent fetch` downloads it from Monash University into `data/pcos-guideline-2023.pdf`.
+- Endocrine guidelines and case reports: download each from its publisher or PubMed Central using the identifiers in the manifest, and save it at the manifest's `path` under `data/`. Licences vary (see [Sources](#sources)); do not redistribute them.
+- Ingestion checks every PDF against the manifest's SHA-256. A missing file, or a different version (publishers sometimes reissue a PDF, as happened with the primary guideline), makes only that document fail; the others are still indexed and the command exits with code 2.
+- Keep the committed manifest. `pcos-agent manifest` rebuilds it from the files on disk and also needs the case-report list `data/pdfs of case reports/case_reports/sources.csv`, which is not committed either. A rebuilt manifest changes what is indexed, so results are no longer comparable with the ones reported here.
+
+**5. Build the index and run a first assessment.** Full ingestion takes about 4 hours on a 4-core CPU; re-runs skip unchanged PDFs.
+
+```bash
+pcos-agent ingest
+pcos-agent qc
+pcos-agent status            # fingerprint and collection counts
+pcos-agent check-leakage     # held-out cases must not be retrievable
+pcos-agent assess --text "A 28-year-old has irregular cycles and hirsutism; ultrasound has not been performed." --no-llm
+```
+
+For MedGemma reasoning, install Ollama and run `ollama pull medgemma:27b-it-q4_K_M` (see [Reasoning model](#reasoning-model-medgemma-27b-via-ollama)); then leave out `--no-llm`. The Windows section below has the same steps with measured timings, progress output and ingestion options.
+
 ## Windows setup
 
 Use a local, non-synced drive for the virtual environment, the model caches and the vector store. The examples use `D:\pcos-agent-local`; any folder outside the repository and outside OneDrive works. The agent **refuses** a Chroma path inside the repository or a OneDrive folder.
