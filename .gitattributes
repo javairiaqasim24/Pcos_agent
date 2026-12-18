@@ -1,0 +1,6 @@
+# Binary formats: never convert line endings (a PDF without NUL bytes can look like text).
+*.pdf binary
+*.docx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
