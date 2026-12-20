@@ -5,6 +5,7 @@ from dataclasses import dataclass
 
 from .labs import find_labs
 from .models import Evidence
+from .negation import attributed_to_other, negated_after
 
 
 @dataclass(frozen=True)
@@ -70,7 +71,8 @@ MFG_RE = re.compile(r"\b(?:modified\s+Ferriman[- ]Gallwey|mFG)(?:\s+score)?\s+(?
 def _negated(narrative: str, start: int) -> bool:
     prefix = narrative[max(0, start - 70):start]
     local = re.split(r"\b(?:and|but|however)\b|[,;]", prefix, flags=re.IGNORECASE)[-1]
-    return bool(re.search(r"\b(?:no|not|without|denies?)\b[^.;]{0,65}$", local, re.IGNORECASE))
+    return bool(re.search(r"\b(?:no|not|without|denies?|negative\s+for|absence\s+of|free\s+of)\b[^.;]{0,65}$",
+                          local, re.IGNORECASE))
 
 
 def _ultrasound_limited(narrative: str, match: re.Match[str]) -> bool:
@@ -94,6 +96,8 @@ def _append(evidence: list[Evidence], criterion: str, polarity: str, aspect: str
 
 
 def _append_span(evidence: list[Evidence], criterion: str, polarity: str, aspect: str, start: int, end: int, narrative: str) -> None:
+    if attributed_to_other(narrative, start):  # "her sister has irregular periods" is not about the patient
+        return
     key = (criterion, polarity, aspect, start, end)
     if any((e.criterion, e.polarity, e.aspect, e.start, e.end) == key for e in evidence):
         return
@@ -103,8 +107,22 @@ def _append_span(evidence: list[Evidence], criterion: str, polarity: str, aspect
 
 HISTORY_MARKER_RE = re.compile(r"\b(?:until|previously|initially|used to|formerly|at first|originally)\b", re.IGNORECASE)
 PAST_TENSE_RE = re.compile(r"\b(?:were|was|had been)\b", re.IGNORECASE)
-AGE_RE = re.compile(r"\b(?P<age>\d{1,2})[- ]year[- ]old\b|\baged?\s*(?:is|:)?\s*(?P<age2>\d{1,2})\b", re.IGNORECASE)
-MENARCHE_RE = re.compile(r"\bmenarche\s+(?:was\s+|occurred\s+)?at\s+(?:the\s+)?(?:age\s+(?:of\s+)?)?(?P<age>\d{1,2})\b", re.IGNORECASE)
+AGE_RE = re.compile(r"\b(?P<age>\d{1,2})[- ]year[- ]old\b|\b(?:aged|age\s*(?:is|:|=|of)?)\s*(?P<age2>\d{1,2})\b", re.IGNORECASE)
+RELATIVE_AFTER_RE = re.compile(r"\s+(?:[\w-]+\s+)?(?:mother|sisters?|aunts?|grandmothers?|daughters?|cousins?|father|brothers?|twin|relatives?|niece)\b", re.IGNORECASE)
+# "menarche at age 12", "regular until age 26": an age at an event, not the patient's current age.
+EVENT_AGE_PREFIX_RE = re.compile(r"\b(?:at|from|since|by|until|till|before|after|when)\s+(?:the\s+)?$", re.IGNORECASE)
+MENARCHE_RE = re.compile(
+    r"\bmenarche\s*(?:[:=]\s*|(?:was\s+|occurred\s+)?(?:at\s+)?(?:the\s+)?(?:age\s+(?:of\s+)?)?)(?P<age>\d{1,2})\b(?!\s*(?:years?|months?)\b)",
+    re.IGNORECASE,
+)
+_NUMBER_WORDS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+_NUM = r"\d{1,2}(?:\.\d)?|one|two|three|four|five|six|seven|eight|nine|ten"
+YEARS_POST_MENARCHE_RE = re.compile(
+    rf"\b(?P<n>{_NUM})\s+(?P<unit>years?|months?)\s+(?:post[- ]?menarche|after\s+(?:her\s+)?menarche|since\s+(?:her\s+)?menarche)\b"
+    rf"|\bmenarche\s+(?:was\s+|occurred\s+)?(?P<n2>{_NUM})\s+years?\s+ago\b"
+    r"|\b(?P<lt1>less\s+than\s+(?:a|one)\s+year|within\s+(?:the\s+)?(?:first\s+)?(?:a\s+|one\s+)?year)\s+(?:post[- ]?menarche|after\s+(?:her\s+)?menarche|since\s+(?:her\s+)?menarche|of\s+menarche)\b",
+    re.IGNORECASE,
+)
 
 
 def _sentence_bounds(narrative: str, start: int, end: int) -> tuple[int, int]:
@@ -135,14 +153,66 @@ def _historical_c1(evidence: list[Evidence], narrative: str) -> list[Evidence]:
     return result
 
 
+def current_age(narrative: str) -> int | None:
+    """The patient's current age: the first stated age that is not the age at some event."""
+    for match in AGE_RE.finditer(narrative):
+        if match.group("age2") and EVENT_AGE_PREFIX_RE.search(narrative[max(0, match.start() - 40):match.start()]):
+            continue
+        if attributed_to_other(narrative, match.start()) or RELATIVE_AFTER_RE.match(narrative, match.end()):
+            continue  # "whose mother is 45", "her 45-year-old mother"
+        return int(match.group("age") or match.group("age2"))
+    return None
+
+
+def years_post_menarche(narrative: str) -> float | None:
+    """Stated years since menarche, else current age minus age at menarche."""
+    match = YEARS_POST_MENARCHE_RE.search(narrative)
+    if match:
+        if match.group("lt1"):
+            return 0.5
+        word = (match.group("n") or match.group("n2")).lower()
+        value = float(_NUMBER_WORDS.get(word, 0) or word)
+        return value / 12 if (match.group("unit") or "").lower().startswith("month") else value
+    age, menarche = current_age(narrative), MENARCHE_RE.search(narrative)
+    if age is not None and menarche is not None and age >= int(menarche.group("age")):
+        return float(age - int(menarche.group("age")))
+    return None
+
+
 def is_adolescent(narrative: str) -> bool:
     """Under 18, or within 8 years of menarche (guideline: no ultrasound/AMH for PCOM)."""
-    age_match = AGE_RE.search(narrative)
-    if not age_match:
-        return False
-    age = int(age_match.group("age") or age_match.group("age2"))
-    menarche = MENARCHE_RE.search(narrative)
-    return age < 18 or (menarche is not None and age - int(menarche.group("age")) < 8)
+    age, ypm = current_age(narrative), years_post_menarche(narrative)
+    if age is None:
+        return ypm is not None and ypm < 8
+    return age < 18 or (ypm is not None and ypm < 8)
+
+
+def cycle_polarity(low: int, high: int, ypm: float | None, adolescent: bool) -> str:
+    """Polarity of a cycle length (2023 guideline, irregular cycles by years post-menarche).
+
+    <1 year post-menarche irregular cycles are normal (pubertal transition); 1 to <3 years:
+    <21 or >45 days; 3 years onward: <21 or >35 days.
+    """
+    if ypm is not None and ypm < 1:
+        return "uncertain"
+    if low < 21:
+        return "positive"
+    if adolescent and ypm is None:  # years post-menarche unknown: the 1-3 year >45-day limit may apply
+        return "positive" if high > 45 else "uncertain" if high > 35 else "negative"
+    if high > (45 if ypm is not None and ypm < 3 else 35):
+        return "positive"
+    return "negative"
+
+
+def _pubertal_c1(evidence: list[Evidence], narrative: str, ypm: float | None) -> list[Evidence]:
+    """Within the first year after menarche, irregular cycles are part of the pubertal transition."""
+    if ypm is None or ypm >= 1:
+        return evidence
+    return [
+        Evidence(e.criterion, "uncertain", e.statement, e.quote, e.start, e.end, e.explicit, "pubertal")
+        if e.criterion == "C1" and e.polarity in {"positive", "negative"} else e
+        for e in evidence
+    ]
 
 
 def _adolescent_c3(evidence: list[Evidence], narrative: str) -> list[Evidence]:
@@ -158,17 +228,19 @@ def _adolescent_c3(evidence: list[Evidence], narrative: str) -> list[Evidence]:
 def extract_evidence(narrative: str) -> list[Evidence]:
     """Extract explicit evidence with exact, end-exclusive narrative spans."""
     evidence: list[Evidence] = []
+    ypm, adolescent = years_post_menarche(narrative), is_adolescent(narrative)
     for spec in PATTERNS:
         for match in re.finditer(spec.pattern, narrative, flags=re.IGNORECASE):
-            if spec.polarity == "positive" and _negated(narrative, match.start()):
+            if spec.polarity == "positive" and (_negated(narrative, match.start()) or negated_after(narrative, match.end())):
                 continue
             _append(evidence, spec.criterion, spec.polarity, spec.aspect, match, narrative)
 
     interval_spans = []
     for match in CYCLE_INTERVAL_RE.finditer(narrative):
-        high = int(match.group("high") or match.group("low"))
+        low = int(match.group("low"))
+        high = int(match.group("high") or low)
         interval_spans.append((match.start(), match.end()))
-        _append(evidence, "C1", "positive" if high > 35 else "negative", "ovulation", match, narrative)
+        _append(evidence, "C1", cycle_polarity(min(low, high), max(low, high), ypm, adolescent), "ovulation", match, narrative)
     for match in CYCLE_RANGE_RE.finditer(narrative):
         if any(s < match.end() and match.start() < e for s, e in interval_spans):
             continue
@@ -176,7 +248,7 @@ def extract_evidence(narrative: str) -> list[Evidence]:
         high = int(match.group("high") or match.group("high2") or low)
         if low < 15 or high > 365:  # not a cycle length
             continue
-        _append(evidence, "C1", "positive" if high > 35 else "negative", "ovulation", match, narrative)
+        _append(evidence, "C1", cycle_polarity(min(low, high), max(low, high), ypm, adolescent), "ovulation", match, narrative)
     # A testosterone value judged against the reference range printed beside it.
     for lab in find_labs(narrative, "testosterone"):
         if lab.state in {"high", "normal"}:
@@ -204,13 +276,12 @@ def extract_evidence(narrative: str) -> list[Evidence]:
             value = float(next(value for value in match.groupdict().values() if value is not None))
             polarity = "positive" if value >= 10 and match.groupdict().get("below") is None else "negative"
             _append(evidence, "C3", polarity, "ultrasound", match, narrative)
-    evidence = _adolescent_c3(_historical_c1(evidence, narrative), narrative)
+    evidence = _adolescent_c3(_pubertal_c1(_historical_c1(evidence, narrative), narrative, ypm), narrative)
     return sorted(evidence, key=lambda e: (e.start, e.end, e.criterion, e.polarity))
 
 
 def detect_missing(narrative: str, evidence: list[Evidence], exclusions: dict | None = None) -> dict[str, list[str]]:
     present = {e.criterion for e in evidence}
-    lower = narrative.lower()
     missing: dict[str, list[str]] = {"C1": [], "C2": [], "C3": []}
     if "C1" not in present:
         missing["C1"].append("Menstrual cycle interval/pattern or objective ovulation evidence")
@@ -218,7 +289,7 @@ def detect_missing(narrative: str, evidence: list[Evidence], exclusions: dict | 
         missing["C2"].append("Clinical hirsutism assessment and/or validated androgen measurements")
     if "C3" not in present:
         missing["C3"].append("Adult ovarian ultrasound morphology or assay-specific AMH result")
-    if not re.search(r"\bage\s*(?:is|:)?\s*\d+|\b\d{1,2}[- ]year[- ]old\b", lower):
+    if current_age(narrative) is None:
         missing["C1"].append("Age and years post-menarche")
         missing["C3"].append("Age/adolescent status (AMH and ultrasound are not diagnostic in adolescents)")
     if exclusions is None:

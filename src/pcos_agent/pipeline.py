@@ -6,7 +6,7 @@ from datetime import UTC, datetime
 
 from .config import PRIMARY_GUIDELINE_ID, Settings
 from .exclusions import assess_exclusions, derive_overall_assessment
-from .extraction import detect_missing, extract_evidence
+from .extraction import detect_missing, extract_evidence, is_adolescent
 from .models import AuditTrace, Citation, CriterionAssessment
 from .reasoning import LABELS, Reasoner, polarity_summary
 from .validators import run_validators
@@ -49,7 +49,7 @@ def run_assessment(narrative: str, retriever, settings: Settings,
             criterion, LABELS[criterion], finding.status, finding.rationale,
             relevant, citations, missing_by_criterion[criterion],
         )
-    overall = derive_overall_assessment(assessments, exclusions, evidence)
+    overall = derive_overall_assessment(assessments, exclusions, evidence, is_adolescent(narrative))
     guidance = retriever.exclusion_guidance(exclusions)
 
     now = datetime.now(UTC)

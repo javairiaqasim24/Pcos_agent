@@ -4,6 +4,7 @@ import re
 from typing import Any
 
 from .labs import ANALYTES, find_labs
+from .negation import not_a_patient_finding
 
 ROUTINE_TESTS = ("TSH", "prolactin", "17-hydroxyprogesterone", "FSH")
 # "high-normal" / "low-normal" are normal results, not abnormal ones.
@@ -156,6 +157,11 @@ def _negated(narrative: str, start: int) -> bool:
     return not NEGATION_RESET_RE.search(prefix[negations[-1].end():])
 
 
+def _is_finding(narrative: str, match: re.Match[str]) -> bool:
+    """Not negated before ("no galactorrhoea") or after ("galactorrhoea is absent"), and about the patient."""
+    return not _negated(narrative, match.start()) and not not_a_patient_finding(narrative, match.start(), match.end())
+
+
 def _flag(kind: str, narrative: str, start: int, end: int) -> dict[str, Any]:
     return {"kind": kind, "text": narrative[start:end], "start": start, "end": end}
 
@@ -177,7 +183,7 @@ def _flag_position(flag: dict[str, Any]) -> tuple[int, int, str]:
 
 
 def _first_feature(narrative: str, pattern: str) -> re.Match[str] | None:
-    return next((m for m in re.finditer(pattern, narrative, re.I) if not _negated(narrative, m.start())), None)
+    return next((m for m in re.finditer(pattern, narrative, re.I) if _is_finding(narrative, m)), None)
 
 
 def assess_exclusions(narrative: str) -> dict[str, Any]:
@@ -199,7 +205,7 @@ def assess_exclusions(narrative: str) -> dict[str, Any]:
     red_flags = []
     for kind, pattern in RED_FLAG_PATTERNS:
         for match in re.finditer(pattern, narrative, re.I):
-            if not _negated(narrative, match.start()):
+            if _is_finding(narrative, match):
                 red_flags.append(_flag(kind, narrative, match.start(), match.end()))
     for lab in find_labs(narrative, "testosterone"):
         ratio = lab.times_upper_limit
@@ -244,8 +250,11 @@ def assess_exclusions(narrative: str) -> dict[str, Any]:
     }
 
 
-def derive_overall_assessment(assessments: dict[str, Any], exclusions: dict[str, Any], evidence: list[Any]) -> dict[str, Any]:
+def derive_overall_assessment(assessments: dict[str, Any], exclusions: dict[str, Any], evidence: list[Any],
+                              adolescent: bool = False) -> dict[str, Any]:
     statuses = {key: assessment.status.value for key, assessment in assessments.items()}
+    if adolescent:
+        return _adolescent_overall(statuses, exclusions)
     supported = sum(value == "supported" for value in statuses.values())
     possible = supported + sum(value == "indeterminate" for value in statuses.values())
     if exclusions["state"] == "alternative_diagnosis_must_be_excluded":
@@ -275,5 +284,38 @@ def derive_overall_assessment(assessments: dict[str, Any], exclusions: dict[str,
         "supported_criteria_count": supported,
         "possible_criteria_count": possible,
         "exclusion_state": exclusions["state"],
+        "source": "deterministic_text_only_policy",
+    }
+
+
+def _adolescent_overall(statuses: dict[str, str], exclusions: dict[str, Any]) -> dict[str, Any]:
+    """2023 guideline, adolescents: both ovulatory dysfunction (C1) and hyperandrogenism (C2) are
+    required; ultrasound and AMH are not used, so C3 cannot count towards the diagnosis."""
+    required = (statuses["C1"], statuses["C2"])
+    supported = sum(value == "supported" for value in required)
+    possible = supported + sum(value == "indeterminate" for value in required)
+    if exclusions["state"] == "alternative_diagnosis_must_be_excluded":
+        status = "alternative_diagnosis_must_be_excluded"
+        rationale = "An explicit alternative-cause signal takes precedence over a PCOS overall conclusion."
+    elif supported == 2 and exclusions["state"] == "incomplete":
+        status = "alternative_causes_not_excluded"
+        rationale = "Adolescent: C1 and C2 are both supported, but routine alternative causes are not adequately excluded."
+    elif supported == 2:
+        status = "pcos_criteria_met"
+        rationale = "Adolescent: C1 and C2 are both supported and routine alternative causes are documented as normal."
+    elif possible < 2:
+        status = "pcos_criteria_not_met"
+        rationale = "Adolescent: C1 and C2 are both required and at least one is unsupported; C3 cannot be used."
+    else:
+        status = "indeterminate"
+        rationale = "Adolescent: C1 and C2 are both required and at least one is unresolved; C3 cannot be used."
+    return {
+        "status": status,
+        "rationale": rationale,
+        "criterion_statuses": statuses,
+        "supported_criteria_count": supported,
+        "possible_criteria_count": possible,
+        "exclusion_state": exclusions["state"],
+        "adolescent_rule": True,
         "source": "deterministic_text_only_policy",
     }

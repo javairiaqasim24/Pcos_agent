@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from .exclusions import derive_overall_assessment
+from .extraction import is_adolescent
 from .models import AuditTrace, CriterionStatus, ValidationResult
 from .reasoning import polarity_summary, status_from_evidence
 
@@ -66,7 +67,8 @@ def validate_polarity_consistency(trace: AuditTrace) -> ValidationResult:
 
 def validate_overall_consistency(trace: AuditTrace) -> ValidationResult:
     expected = derive_overall_assessment(
-        trace.assessments, trace.exclusion_assessment, trace.extracted_evidence
+        trace.assessments, trace.exclusion_assessment, trace.extracted_evidence,
+        is_adolescent(trace.input.get("narrative", "")),
     )
     actual = trace.overall_assessment
     errors = []
